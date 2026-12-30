@@ -1,0 +1,44 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings (this course's recommended IDE)
+.spyderproject
+.spyproject
+
+# Claude Code local config
+.claude/
+
+# Instructor-only materials (planning docs, dev tooling, scene-authoring backups) -
+instructor/
+
+# Local editor settings and downloaded materials
+/.vscode/
+/books/
+/ifsr.zip
+
+# Generated result plots (each assignment's main.py regenerates its own on every run)
+Assignment_*/result.png
+Assignment_1/result*.png
+Tutorial_1/result.png
